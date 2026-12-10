@@ -1,0 +1,28 @@
+.header {
+    margin: 10px;
+    background-color: red;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    text-decoration: underline;
+    text-shadow: 10px;
+    color: aqua;
+}
+
+h2 {
+    color: yellow;
+}
+
+.btn {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    size: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+}
